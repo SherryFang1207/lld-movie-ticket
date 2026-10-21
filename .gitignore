@@ -1,0 +1,10 @@
+### Build output ###
+out/
+bin/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+
+### OS ###
+.DS_Store
